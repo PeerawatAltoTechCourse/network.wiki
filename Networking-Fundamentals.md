@@ -146,3 +146,7 @@ _Limitations:_
 
 - BEEN REPLACED WITH SWITCH
 
+**6.Switch**
+
+<img width="432" alt="image" src="https://github.com/PeerawatAltoTechCourse/network/assets/132571902/064543e6-4728-4103-ae4a-5f6d279b6351">
+
