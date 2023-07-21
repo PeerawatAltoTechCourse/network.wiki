@@ -1,3 +1,7 @@
+(My Name : Peerawat Yontamuti , Nickname : Tent)
+
+**Weekly Lecture : Class 1 , Intro to networking**
+
 Taking This Class On :  https://www.facebook.com/altoaiotacademy
 
 Infomations : Me , Classmates , Chat GPT
